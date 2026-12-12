@@ -15,3 +15,9 @@ Run it with:
 ```sh
 python3 -P -s main.py
 ```
+
+The joke is the slow evolution every adult recognises: one shirt draped
+over a chair is "I'll wear it again", a week later the chair has quietly
+become furniture with a dress code. `main.py` validates the tip against
+the bounty gate (1-160 characters, at most 25 words, single line) before
+writing it, so the entry can never drift out of spec unnoticed.
